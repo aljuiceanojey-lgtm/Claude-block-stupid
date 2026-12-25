@@ -1,1 +1,1 @@
-{ "parent": "cloudmod:block/cloud" }
+{ "parent": "minecraft:block/cube_all", "textures": { "all": "cloudmod:block/cloud" } }
