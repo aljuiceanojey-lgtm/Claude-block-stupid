@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": ["WW", "WW"],
-  "key": { "W": { "item": "minecraft:white_wool" } },
+  "key": { "W": "minecraft:white_wool" },
   "result": { "id": "cloudmod:cloud", "count": 4 }
 }
