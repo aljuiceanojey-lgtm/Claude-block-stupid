@@ -1,4 +1,1 @@
-{
-  "type": "minecraft:block",
-  "pools": [{ "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "cloudmod:cloud" }] }]
-}
+{ "parent": "minecraft:block/cube_all", "textures": { "all": "cloudmod:block/cloud" } }
