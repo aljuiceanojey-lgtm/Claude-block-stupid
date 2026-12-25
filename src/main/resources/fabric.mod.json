@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudmod",
+  "version": "1.0.0",
+  "name": "Cloud Mod",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.cloudmod.CloudMod"],
+    "client": ["com.example.cloudmod.CloudModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
