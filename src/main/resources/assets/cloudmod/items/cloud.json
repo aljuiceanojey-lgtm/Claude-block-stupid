@@ -1,1 +1,1 @@
-{ "parent": "cloudmod:block/cloud" }
+{ "model": { "type": "minecraft:model", "model": "cloudmod:block/cloud" } }
