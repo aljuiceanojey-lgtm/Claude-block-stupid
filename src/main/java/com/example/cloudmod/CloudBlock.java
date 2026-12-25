@@ -15,7 +15,7 @@ public class CloudBlock extends TransparentBlock {
     @Override
     public void randomDisplayTick(BlockState state, World world, BlockPos pos, Random random) {
         if (random.nextInt(12) == 0) {
-            world.addParticle(ParticleTypes.CLOUD,
+            world.addParticleClient(ParticleTypes.CLOUD,
                     pos.getX() + random.nextDouble(),
                     pos.getY() + random.nextDouble(),
                     pos.getZ() + random.nextDouble(),
